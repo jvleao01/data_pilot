@@ -1,0 +1,24 @@
+[theme]
+base = "dark"
+primaryColor = "#9179ff"
+backgroundColor = "#0b0f1a"
+secondaryBackgroundColor = "#151c2e"
+textColor = "#e8ebf4"
+borderColor = "#2a3450"
+linkColor = "#22d3ee"
+violetColor = "#8b6dff"
+violetTextColor = "#b3a1ff"
+baseRadius = "0.9rem"
+metricValueFontSize = "1.6rem"
+metricValueFontWeight = 700
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+paddingTop = "1.5rem"
+
+[server]
+address = "localhost"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
